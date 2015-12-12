@@ -21,3 +21,6 @@ Orbs - Orbs will be collected throughout the game by first finding soul ether we
 Prism Parts - As you find loot, you will find prism parts.  These prism parts, when enough of one kind are collected, can unlock crafting options for the player, including new orb colors, gear, and other items.
 
 Loot - Loot is very important, but I don't want an abundance of weapons, like 4-5.  Everything the player finds will either be soul ether, prism parts, orbs from fallen enemies, or particular quest items.  The crafting will be able to create everything else.  Once the prism parts are collected for a specific item, then that becomes unlocked forever in your crafting screen.  crafted items include: orbs, weapons and armor, tiles and other world elements, and possibly quest items.
+
+
+Right now the focus needs to be on creating the structures for the trees and the tiles.  everything else can be a feature after that.
